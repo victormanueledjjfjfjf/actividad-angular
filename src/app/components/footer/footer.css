@@ -1,0 +1,36 @@
+/* Estilos generales del footer */
+.footer {
+  background-color: #1a1a1a; /* Fondo oscuro */
+  color: #fff;              /* Texto en blanco */
+  padding: 20px 0;          /* Espaciado arriba y abajo */
+  text-align: center;       /* Centra el texto */
+  margin-top: auto;         /* Empuja el footer al final de la página */
+}
+
+/* Contenedor principal dentro del footer */
+.footer-container {
+  width: 90%;               /* Ocupa el 90% del ancho disponible */
+  margin: 0 auto;           /* Centra el contenedor */
+  display: flex;            /* Flexbox para organizar el contenido */
+  flex-direction: column;   /* Elementos en columna (texto arriba, links abajo) */
+  gap: 10px;                /* Espacio entre elementos */
+}
+
+/* Links del footer */
+.footer-links {
+  display: flex;            /* Flexbox para organizar los links */
+  justify-content: center;  /* Centra los links horizontalmente */
+  gap: 20px;                /* Espaciado entre links */
+}
+
+/* Estilos de los enlaces */
+.footer-links a {
+  color: #00bcd4;           /* Color azul llamativo */
+  text-decoration: none;    /* Sin subrayado */
+  font-weight: bold;        /* Negrita para resaltar */
+}
+
+/* Efecto hover cuando el usuario pasa el mouse */
+.footer-links a:hover {
+  text-decoration: underline; /* Subraya al pasar el mouse */
+}
